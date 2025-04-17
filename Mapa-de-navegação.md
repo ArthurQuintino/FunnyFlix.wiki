@@ -1,7 +1,7 @@
 ![image](https://github.com/user-attachments/assets/83e27819-332b-49bc-8e83-ea764f2eb14f)
 ![image](https://github.com/user-attachments/assets/9ec0a1a2-105b-4b64-a1c7-003ca41d8c5c)
 
-Widgets utilizados e seus principais parâmetros
+<h2>Widgets utilizados e seus principais parâmetros</h2>
 
 <h3>1. Image </h3>
 <p>Este Widget será utilizado para adicionar imagens na aplicação. 
@@ -25,7 +25,7 @@ Border: Basicamente define bordas na imagem. <br>
 
 ---
 
-<h3>4. Scaffold</h3>
+<h3>2. Scaffold</h3>
 
 <p>O scaffold será a base para colocarmos nossos widgets. Ele será basicamente o esqueleto do aplicativo. 
 
@@ -38,7 +38,7 @@ drawer : uma sideBar que irá conter nossos redirecionamentos. <br>
 
 ---
 
-<h3>5. AppBar</h3>
+<h3>3. AppBar</h3>
 <p>Este widget por sua vez é basicamente a barra de navegação do aplicativo.
 
 <h4>Principais parâmetros:</h4>
@@ -52,7 +52,7 @@ textTheme: Define as propriedades e aparências do título ou texto da appbar. <
 
 ---
 
-<h3>2. Column</h3>
+<h3>4. Column</h3>
 <p>Será utilizado para comportar os elementos de forma vertical.
 
 <h4> Principais parâmetros:</h4>
@@ -65,7 +65,7 @@ mainAxisSize: serve para delimitar o tamanho da column. <br>
 
 ---
 
-<h3>Center</h3>
+<h3>5. Center</h3>
 
 <p>O widget center estará em toda a aplicação pois ele centraliza todo o conteúdo da pagina, ou seja de seus widgets filhos.
 
@@ -93,7 +93,7 @@ style : Define questões de aparência(Tamanho da fonte e cor). <br>
 ---
 
 
-<h3> 7. List view </h3>
+<h3>7. List view </h3>
 
 <p> Este será utilizado para implementar uma lista vertical rolavel de itens. Por meio do metodo .Builder que será construido automaticamente de acordo com a lista</p>
 
