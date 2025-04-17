@@ -110,10 +110,10 @@ padding: cria um espaço dentro do elemento. <br>
 <p>Este por sua vez será utilizado para implementação de um card com bordas arredondadas. 
 
 <h4>Principais Parâmetros:</h4>
-color: Define a cor de fundo do Card.
-elevation: Define a elevação para o efeito de sombra do card.
-shape: Define o formato do card.
-margin: Define uma margem fora do card.
+color: Define a cor de fundo do Card. <br>
+elevation: Define a elevação para o efeito de sombra do card. <br>
+shape: Define o formato do card. <br>
+margin: Define uma margem fora do card. <br>
 </p>
 
 ---
@@ -123,10 +123,10 @@ margin: Define uma margem fora do card.
 <p>O Footer será utilizado para criar um rodapé inferior ao nosso aplicativo.
 
 <h4>Principais Parâmetros:</h4>
-Decoration: Define a customização da decoração do footer como bordas, imagens e cores.
-alignment: Define o alinhamento do conteúdo dentro do footer.
-backgroundColor: Para definir a cor de fundo (Caso o decoration não esteja sendo aplicado).
-padding: Define um espaço de margem dentro do footer.
+Decoration: Define a customização da decoração do footer como bordas, imagens e cores. <br>
+alignment: Define o alinhamento do conteúdo dentro do footer. <br>
+backgroundColor: Para definir a cor de fundo (Caso o decoration não esteja sendo aplicado). <br>
+padding: Define um espaço de margem dentro do footer. <br>
 
 Por se tratar de um elemento que precisa ser importado o link da biblioteca do Flutter footer  é: https://pub.dev/documentation/footer/latest/
 </p>
@@ -139,12 +139,12 @@ Por se tratar de um elemento que precisa ser importado o link da biblioteca do F
 
 <h4>Principais parâmetros:</h4>
 <p>onPressed() Este parâmetro é para quando o botão for pressionado, ele executar alguma ação, nesse caso, o botão está sendo utilizado para direcionar para outra página, logo essa funcionalidade devera ser implantada nesse parâmetro. <br>
-Text: Define o Texto do botão <br>
-Style: Serve para definir alguns parâmetros de estilo como cor de fundo ou elevação do botão <br>
-backgroundColor: Cor de fundo <br>
-Elevation: Faz um efeito visual de elevação do botão <br>
-Shape: Serve para definir o arredondamento da figura<br>
-BorderRadius: determina o raio da borda<br> </p>
+Text: Define o Texto do botão. <br>
+Style: Serve para definir alguns parâmetros de estilo como cor de fundo ou elevação do botão. <br>
+backgroundColor: Cor de fundo. <br>
+Elevation: Faz um efeito visual de elevação do botão. <br>
+Shape: Serve para definir o arredondamento da figura. <br>
+BorderRadius: determina o raio da borda. <br> </p>
 
 ---
 
@@ -153,16 +153,16 @@ BorderRadius: determina o raio da borda<br> </p>
 <p>Será utilizado para comportar widgets filhos e personalizar específicas areas.</p>
 
 <h4>Principais parâmetros:</h4>
-<p>children: widgets que serão inseridos no container; <br>
-Width: Define a largura da imagem a ser mostrada; <br>
-Height: Define a altura da imagem a ser mostrada; <br>
-Color: Ajusta a cor do container; <br>
-Margin: Ajusta a margem do container; <br>
-BorderRadius: este define o container com uma borda arredondada; <br>
-Border: Basicamente define as bordas do container; <br>
-transform: Serve para manipular a posição do container, dimensionando ou rotacionando; <br>
-padding: cria um “espaço” em volta do elemento dentro das bordas delimitadas; <br>
-Alignment: ajusta o alinhamento do conteúdo do container; <br> </p>
+<p>children: widgets que serão inseridos no container. <br>
+Width: Define a largura da imagem a ser mostrada. <br>
+Height: Define a altura da imagem a ser mostrada. <br>
+Color: Ajusta a cor do container. <br>
+Margin: Ajusta a margem do container. <br>
+BorderRadius: este define o container com uma borda arredondada. <br>
+Border: Basicamente define as bordas do container. <br>
+transform: Serve para manipular a posição do container, dimensionando ou rotacionando. <br>
+padding: cria um “espaço” em volta do elemento dentro das bordas delimitadas. <br>
+Alignment: ajusta o alinhamento do conteúdo do container. <br> </p>
 
 --- 
 <h3>12. Row</h3>
@@ -170,6 +170,6 @@ Alignment: ajusta o alinhamento do conteúdo do container; <br> </p>
 <p>Este será utilizado para organizar as fotos em uma linha horizontal</p>
 
 <h4>Principais Parâmetros:</h4>
-<p>children: widgets que serão inseridos nesta linha horizontal;<br>
-mainAxisAlignment: a forma de como os elementos serão alinhados horizontalmente;<br>
+<p>children: widgets que serão inseridos nesta linha horizontal.<br>
+mainAxisAlignment: a forma de como os elementos serão alinhados horizontalmente.<br>
 mainAxisSize: serve para delimitar o tamanho do row. <br></p>
