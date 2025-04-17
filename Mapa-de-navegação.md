@@ -9,17 +9,16 @@
 <h4>Principais parâmetros:</h4> 
 
 AssetImage: Consegue mostrar imagens do banco de assets; <br>
-
 Width: Define a largura da imagem a ser mostrada; <br>
 Height: Define a altura da imagem a ser mostrada; <br>
 Alignment: Ajusta o alinhamento da imagem; <br>
 
 Fit: encarrega-se de “encaixar” a imagem dentro do espaço disponibilizado, as opções mais usadas são: <br>
-Cover (Cobrir) a imagem cobre todo o espaço até mesmo se precisar ser recortada; <br>
-Fill (Preencher) Preenche todo o espaço, porém sem ser recortada, mas podendo ser distorcida;  <br>
+Cover(Cobrir) a imagem cobre todo o espaço até mesmo se precisar ser recortada; <br>
+Fill(Preencher) Preenche todo o espaço, porém sem ser recortada, mas podendo ser distorcida;  <br>
 contain(contém) é basicamente a imagem aumentada ao máximo, porém sem ser distorcida ou recortada. <br>
 
-BorderRadius:  este define a imagem com uma borda arredondada; <br>
+BorderRadius: este define a imagem com uma borda arredondada; <br>
 Border: Basicamente define bordas na imagem. <br>
 </p>
 
@@ -31,9 +30,9 @@ Border: Basicamente define bordas na imagem. <br>
 
 <h4>Principais parâmetros:</h4>
 
-appBar : barra de navegação do aplicativo; <br>
-body : o corpo do aplicativo, ou seja aquilo que irá receber todos os elementos/objetos; <br>
-drawer : uma sideBar que irá conter nossos redirecionamentos. <br>
+appBar: barra de navegação do aplicativo; <br>
+body: o corpo do aplicativo, ou seja aquilo que irá receber todos os elementos/objetos; <br>
+drawer: uma sideBar que irá conter nossos redirecionamentos. <br>
 </p>
 
 ---
@@ -95,10 +94,10 @@ style : Define questões de aparência(Tamanho da fonte e cor). <br>
 
 <h3>7. List view </h3>
 
-<p>Este será utilizado para implementar uma lista vertical rolavel de itens. Por meio do metodo .Builder que será construido automaticamente de acordo com a lista</p>
+<p>Este será utilizado para implementar uma lista vertical scrollavel de itens. Por meio do método .Builder que será construido automaticamente de acordo com a lista</p>
 
 <h4>Principais Parâmetros:</h4>
-<p>itemAccount: basicamente a quantidade de itens que tera a lista. normalmente se coloca o lenght da sua list. <br>
+<p>itemAccount: basicamente a quantidade de itens que terá a lista. normalmente se coloca o lenght da sua list. <br>
 scrollDirection: é simplificadamente a direção do scroll vertical ou horizontal <br>
 padding: cria um espaço dentro do elemento. <br>
 </p>
@@ -108,7 +107,7 @@ padding: cria um espaço dentro do elemento. <br>
 
 <h3>8. Card</h3>
 
-<p>Este por sua vez sera utilizado para implementação de um card com bordas arredondadas. 
+<p>Este por sua vez será utilizado para implementação de um card com bordas arredondadas. 
 
 <h4>Principais Parâmetros:</h4>
 color: Define a cor de fundo do Card.
@@ -121,7 +120,7 @@ margin: Define uma margem fora do card.
 
 <h3>9. Footer </h3>
 
-<p>O Footer sera utilizado para criar um rodapé inferior ao nosso aplicativo.
+<p>O Footer será utilizado para criar um rodapé inferior ao nosso aplicativo.
 
 <h4>Principais Parâmetros:</h4>
 Decoration: Define a customização da decoração do footer como bordas, imagens e cores.
@@ -129,14 +128,14 @@ alignment: Define o alinhamento do conteúdo dentro do footer.
 backgroundColor: Para definir a cor de fundo (Caso o decoration não esteja sendo aplicado).
 padding: Define um espaço de margem dentro do footer.
 
-Por se tratar de um elemento externo o link da biblioteca do Flutter footer  é: https://pub.dev/documentation/footer/latest/
+Por se tratar de um elemento que precisa ser importado o link da biblioteca do Flutter footer  é: https://pub.dev/documentation/footer/latest/
 </p>
 
 ---
 
-<h3>16. ElevatedButton</h3>
+<h3>10. ElevatedButton</h3>
 
-<p>Este é utilizado para criar botões com caracteristicas pre-definidas</p>
+<p>Este é utilizado para criar botões com características pré-definidas</p>
 
 <h4>Principais parâmetros:</h4>
 <p>onPressed() Este parâmetro é para quando o botão for pressionado, ele executar alguma ação, nesse caso, o botão está sendo utilizado para direcionar para outra página, logo essa funcionalidade devera ser implantada nesse parâmetro. <br>
@@ -149,7 +148,7 @@ BorderRadius: determina o raio da borda<br> </p>
 
 ---
 
-<h3>10. Container</h3>
+<h3>11. Container</h3>
 
 <p>Será utilizado para comportar widgets filhos e personalizar específicas areas.</p>
 
@@ -166,9 +165,9 @@ padding: cria um “espaço” em volta do elemento dentro das bordas delimitada
 Alignment: ajusta o alinhamento do conteúdo do container; <br> </p>
 
 --- 
-<h3> 15. Row</h3>
+<h3>12. Row</h3>
 
-<p>Este será utilizado para organizar os botões em uma linha horizontal, para ir para outras páginas no tamagotchi</p>
+<p>Este será utilizado para organizar as fotos em uma linha horizontal</p>
 
 <h4>Principais Parâmetros:</h4>
 <p>children: widgets que serão inseridos nesta linha horizontal;<br>
