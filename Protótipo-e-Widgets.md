@@ -126,7 +126,7 @@ margin: Define uma margem fora do card. <br>
 Decoration: Define a customização da decoração do footer como bordas, imagens e cores. <br>
 alignment: Define o alinhamento do conteúdo dentro do footer. <br>
 backgroundColor: Para definir a cor de fundo (Caso o decoration não esteja sendo aplicado). <br>
-padding: Define um espaço de margem dentro do footer. <br>
+padding: Define um espaço de margem dentro do footer. <br> <br>
 
 Por se tratar de um elemento que precisa ser importado o link da biblioteca do Flutter footer  é: https://pub.dev/documentation/footer/latest/
 </p>
