@@ -1,5 +1,5 @@
 ![image](https://github.com/user-attachments/assets/83e27819-332b-49bc-8e83-ea764f2eb14f)
-![image](https://github.com/user-attachments/assets/a8396399-9162-4f00-b6dc-e03be19dfe00)
+![image](https://github.com/user-attachments/assets/7c23444b-de70-40d2-9888-2769b94d77cf)
 
 <h2>Widgets utilizados e seus principais parâmetros</h2>
 
