@@ -1,4 +1,5 @@
-# Principais funcionalidades:
+# Descrição detalhada da aplicação
+## Principais funcionalidades:
 
 **Listar filmes:** a principal função do FunnyFlix será a de exibir filmes de comédia, tanto para o entretimento quanto para a descoberta de novas obras. Nosso catálogo conta com produções internacionais, porém buscamos promover a indústria cinematográfica nacional, portanto, recomendamos também filmes de comédia brasileiros.
 
