@@ -12,4 +12,5 @@
 
 # Recursos implementados:
 **Importação e uso de dados externos:** a partir da implementação e a declaração do arquivo JSON, nosso aplicativo já está apto para receber dados externos(via arquivo JSON).
+
 **Navegação externa:** quanto o usuário quiser assistir qualquer filme do nosso catálogo, ele pode ser redirecionado para um outro app de serviço de streaming a partir da página do filme escolhido.
